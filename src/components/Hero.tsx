@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowDown, Download, Mail } from "lucide-react";
 import heroImage from "@/assets/hero-image.jpg";
+import FloatingElements from "@/components/3D/FloatingElements";
 
 const Hero = () => {
   const scrollToSection = (sectionId: string) => {
@@ -23,6 +24,9 @@ const Hero = () => {
           className="w-full h-full object-cover opacity-20" 
         />
       </div>
+
+      {/* 3D Floating Elements */}
+      <FloatingElements className="z-5 opacity-30" />
 
       <div className="container mx-auto px-6 py-20 relative z-10">
         <div className="max-w-4xl mx-auto text-center">

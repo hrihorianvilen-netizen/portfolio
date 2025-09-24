@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { User, Code, Award, Target } from "lucide-react";
+import InteractiveGeometry from "@/components/3D/InteractiveGeometry";
 
 const About = () => {
   const skills = [
@@ -27,8 +28,13 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 bg-secondary/30">
-      <div className="container mx-auto px-6">
+    <section id="about" className="py-20 bg-secondary/30 relative">
+      {/* 3D Background */}
+      <div className="absolute inset-0 opacity-20">
+        <InteractiveGeometry />
+      </div>
+      
+      <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="font-display text-4xl md:text-5xl font-bold text-primary mb-6">
